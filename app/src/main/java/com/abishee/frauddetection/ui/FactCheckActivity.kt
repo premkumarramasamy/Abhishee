@@ -25,7 +25,7 @@ class FactCheckActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityFactCheckBinding
     private lateinit var chatAdapter: ChatAdapter
-    private val chatService = FactCheckChatService()
+    private lateinit var chatService: FactCheckChatService
     private lateinit var conversation: Conversation
 
     companion object {
@@ -36,6 +36,9 @@ class FactCheckActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityFactCheckBinding.inflate(layoutInflater)
         setContentView(binding.root)
+
+        // Initialize chat service with context
+        chatService = FactCheckChatService(this)
 
         setupToolbar()
         setupChat()

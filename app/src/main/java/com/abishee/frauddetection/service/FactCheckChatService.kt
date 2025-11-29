@@ -1,6 +1,8 @@
 package com.abishee.frauddetection.service
 
+import android.content.Context
 import android.util.Log
+import com.abishee.frauddetection.R
 import com.abishee.frauddetection.data.*
 import com.abishee.frauddetection.scraper.FinancialNewsAggregator
 import kotlinx.coroutines.Dispatchers
@@ -16,7 +18,7 @@ import java.util.UUID
  * Specialized in detecting financial fraud, scams, and fake claims
  * Integrates Claude AI with real-time fraud alert data
  */
-class FactCheckChatService {
+class FactCheckChatService(private val context: Context) {
 
     private val newsAggregator = FinancialNewsAggregator()
 
@@ -25,9 +27,6 @@ class FactCheckChatService {
         private const val CLAUDE_API_URL = "https://api.anthropic.com/v1/messages"
         private const val MODEL = "claude-sonnet-4-5"
         private const val MAX_TOKENS = 3000
-
-        // Claude API key - hardcoded for direct API calls
-        private const val CLAUDE_API_KEY = "YOUR_CLAUDE_API_KEY_HERE"
 
         // Official domains of legitimate organizations
         private val OFFICIAL_DOMAINS = mapOf(
@@ -322,12 +321,19 @@ Be objective, thorough, and prioritize user safety. Mark as FALSE if it's a scam
      */
     private fun callClaudeAPI(prompt: String): String {
         try {
+            // Get API key from resources
+            val apiKey = context.getString(R.string.claude_api_key)
+
+            if (apiKey.isBlank() || apiKey == "YOUR_CLAUDE_API_KEY_HERE") {
+                throw Exception("Claude API key not configured. Please add your API key to app/src/main/res/values/api_keys.xml")
+            }
+
             val url = URL(CLAUDE_API_URL)
             val connection = url.openConnection() as HttpURLConnection
 
             connection.requestMethod = "POST"
             connection.setRequestProperty("Content-Type", "application/json")
-            connection.setRequestProperty("x-api-key", CLAUDE_API_KEY)
+            connection.setRequestProperty("x-api-key", apiKey)
             connection.setRequestProperty("anthropic-version", "2023-06-01")
             connection.doOutput = true
             connection.connectTimeout = 45000

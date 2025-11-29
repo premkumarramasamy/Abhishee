@@ -21,7 +21,7 @@ class CallScamAnalyzer {
         private const val CLAUDE_API_URL = "https://api.anthropic.com/v1/messages"
         private const val MODEL = "claude-sonnet-4-5"
         private const val MAX_TOKENS = 2000
-        private const val CLAUDE_API_KEY = "YOUR_CLAUDE_API_KEY_HERE"
+        private const val CLAUDE_API_KEY = "API_KEY_REMOVED_SEE_README"
 
         /**
          * Predefined scam patterns for quick detection

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Anthropic Claude API Key - Example Configuration
+
+        To use this app, you need to:
+        1. Copy this file to values folder:
+           cp app/src/main/res-example/api_keys.xml app/src/main/res/values/api_keys.xml
+        2. Get your API key from: https://console.anthropic.com/
+        3. Open app/src/main/res/values/api_keys.xml and replace YOUR_CLAUDE_API_KEY_HERE with your actual API key
+
+        Note: api_keys.xml in values/ is in .gitignore and will NOT be committed to version control
+        This example file is safe to commit as it contains no real keys.
+    -->
+    <string name="claude_api_key">YOUR_CLAUDE_API_KEY_HERE</string>
+</resources>

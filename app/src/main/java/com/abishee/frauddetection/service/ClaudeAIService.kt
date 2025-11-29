@@ -24,7 +24,7 @@ class ClaudeAIService {
         private const val MAX_TOKENS = 2048
 
         // Claude API key - hardcoded for direct API calls from Android
-        private const val CLAUDE_API_KEY = "YOUR_CLAUDE_API_KEY_HERE"
+        private const val CLAUDE_API_KEY = "API_KEY_REMOVED_SEE_README"
     }
 
     /**

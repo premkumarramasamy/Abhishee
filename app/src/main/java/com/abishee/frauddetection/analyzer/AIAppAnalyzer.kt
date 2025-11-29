@@ -5,6 +5,7 @@ import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
 import android.util.Log
+import com.abishee.frauddetection.R
 import com.abishee.frauddetection.data.ApkScanner
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -24,7 +25,6 @@ class AIAppAnalyzer(private val context: Context) {
         private const val CLAUDE_API_URL = "https://api.anthropic.com/v1/messages"
         private const val MODEL = "claude-sonnet-4-5"
         private const val MAX_TOKENS = 1500
-        private const val CLAUDE_API_KEY = "YOUR_CLAUDE_API_KEY_HERE"
 
         // Known legitimate app patterns (whitelisted)
         private val LEGITIMATE_PACKAGES = setOf(
@@ -265,12 +265,15 @@ Be conservative - only mark as MALICIOUS if you have strong evidence. Mark as SU
      * Call Claude API
      */
     private fun callClaudeAPI(prompt: String): String {
+        // Get API key from resources
+        val apiKey = context.getString(R.string.claude_api_key)
+
         val url = URL(CLAUDE_API_URL)
         val connection = url.openConnection() as HttpURLConnection
 
         connection.requestMethod = "POST"
         connection.setRequestProperty("Content-Type", "application/json")
-        connection.setRequestProperty("x-api-key", CLAUDE_API_KEY)
+        connection.setRequestProperty("x-api-key", apiKey)
         connection.setRequestProperty("anthropic-version", "2023-06-01")
         connection.doOutput = true
         connection.connectTimeout = 30000
