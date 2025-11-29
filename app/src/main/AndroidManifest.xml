@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.READ_PHONE_NUMBERS" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.WRITE_CONTACTS" />
+    <uses-permission android:name="android.permission.READ_SMS" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.READ_CALL_LOG" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"
+        tools:ignore="QueryAllPackagesPermission" />
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Abishee"
+        android:networkSecurityConfig="@xml/network_security_config"
+        tools:targetApi="31">
+
+        <!-- Splash Activity -->
+        <activity
+            android:name=".ui.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Abishee.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Onboarding Activity -->
+        <activity
+            android:name=".ui.OnboardingActivity"
+            android:exported="false" />
+
+        <!-- Permission Activity -->
+        <activity
+            android:name=".ui.PermissionActivity"
+            android:exported="false" />
+
+        <!-- Mobile Number Activity -->
+        <activity
+            android:name=".ui.MobileNumberActivity"
+            android:exported="false" />
+
+        <!-- PIN Setup Activity -->
+        <activity
+            android:name=".ui.PinSetupActivity"
+            android:exported="false" />
+
+        <!-- Dashboard Activity -->
+        <activity
+            android:name=".ui.DashboardActivity"
+            android:exported="false" />
+
+        <!-- Malicious Apps Activity -->
+        <activity
+            android:name=".ui.MaliciousAppsActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.DashboardActivity" />
+
+        <!-- Transaction Monitor Activity -->
+        <activity
+            android:name=".ui.TransactionMonitorActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.DashboardActivity" />
+
+        <!-- Test APK Download Activity -->
+        <activity
+            android:name=".ui.TestApkDownloadActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.MaliciousAppsActivity" />
+
+        <!-- Contacts Protection Activity -->
+        <activity
+            android:name=".ui.ContactsProtectionActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.DashboardActivity" />
+
+        <!-- Fraud Trends Activity -->
+        <activity
+            android:name=".ui.FraudTrendsActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.DashboardActivity" />
+
+        <!-- Fact Check Activity -->
+        <activity
+            android:name=".ui.FactCheckActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.DashboardActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Call Screening Activity -->
+        <activity
+            android:name=".ui.CallScreeningActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.DashboardActivity" />
+
+        <!-- SMS Scanner Activity -->
+        <activity
+            android:name=".ui.SMSScannerActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.DashboardActivity" />
+
+        <!-- Transaction Monitor Accessibility Service -->
+        <service
+            android:name=".service.TransactionMonitorService"
+            android:label="@string/transaction_monitor_service_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/transaction_monitor_config" />
+        </service>
+
+        <!-- App Install Monitor Service -->
+        <service
+            android:name=".service.AppInstallMonitorService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+
+        <!-- Call Screening Service -->
+        <service
+            android:name=".service.CallScreeningService"
+            android:exported="false"
+            android:foregroundServiceType="microphone" />
+
+        <!-- Call Screening Receiver -->
+        <receiver
+            android:name=".receiver.CallScreeningReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.PHONE_STATE" />
+                <action android:name="android.intent.action.NEW_OUTGOING_CALL" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+
+</manifest>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Document with checkmark -->
+    <path
+        android:fillColor="?attr/colorPrimary"
+        android:pathData="M14,2H6C4.9,2,4,2.9,4,4v16c0,1.1,0.89,2,1.99,2H18c1.1,0,2-0.9,2-2V8L14,2z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14,2v6h6"/>
+    <!-- Large checkmark -->
+    <path
+        android:fillColor="#4CAF50"
+        android:strokeWidth="1.5"
+        android:strokeColor="#4CAF50"
+        android:pathData="M8,14l2.5,2.5L16,11"/>
+</vector>

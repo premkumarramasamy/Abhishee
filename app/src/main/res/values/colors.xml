@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Gen Z Modern Color Palette - Vibrant & Bold -->
+
+    <!-- Light Theme - Vibrant Purple/Pink Gradient -->
+    <color name="md_theme_light_primary">#7C3AED</color> <!-- Vibrant Purple -->
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#EDE9FE</color> <!-- Light Purple -->
+    <color name="md_theme_light_onPrimaryContainer">#4C1D95</color>
+    <color name="md_theme_light_secondary">#EC4899</color> <!-- Hot Pink -->
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#FCE7F3</color>
+    <color name="md_theme_light_onSecondaryContainer">#9D174D</color>
+    <color name="md_theme_light_tertiary">#06B6D4</color> <!-- Cyan -->
+    <color name="md_theme_light_onTertiary">#FFFFFF</color>
+    <color name="md_theme_light_tertiaryContainer">#CFFAFE</color>
+    <color name="md_theme_light_onTertiaryContainer">#164E63</color>
+    <color name="md_theme_light_error">#EF4444</color>
+    <color name="md_theme_light_errorContainer">#FEE2E2</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_onErrorContainer">#7F1D1D</color>
+    <color name="md_theme_light_background">#FAFAFA</color>
+    <color name="md_theme_light_onBackground">#18181B</color>
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#18181B</color>
+    <color name="md_theme_light_surfaceVariant">#F4F4F5</color>
+    <color name="md_theme_light_onSurfaceVariant">#52525B</color>
+    <color name="md_theme_light_outline">#A1A1AA</color>
+    <color name="md_theme_light_inverseOnSurface">#FAFAFA</color>
+    <color name="md_theme_light_inverseSurface">#27272A</color>
+    <color name="md_theme_light_inversePrimary">#A78BFA</color>
+
+    <!-- Dark Theme - Deep Purple/Pink with Neon Accents -->
+    <color name="md_theme_dark_primary">#A78BFA</color> <!-- Light Purple -->
+    <color name="md_theme_dark_onPrimary">#4C1D95</color>
+    <color name="md_theme_dark_primaryContainer">#6D28D9</color>
+    <color name="md_theme_dark_onPrimaryContainer">#EDE9FE</color>
+    <color name="md_theme_dark_secondary">#F472B6</color> <!-- Pink -->
+    <color name="md_theme_dark_onSecondary">#9D174D</color>
+    <color name="md_theme_dark_secondaryContainer">#DB2777</color>
+    <color name="md_theme_dark_onSecondaryContainer">#FCE7F3</color>
+    <color name="md_theme_dark_tertiary">#22D3EE</color> <!-- Bright Cyan -->
+    <color name="md_theme_dark_onTertiary">#164E63</color>
+    <color name="md_theme_dark_tertiaryContainer">#0891B2</color>
+    <color name="md_theme_dark_onTertiaryContainer">#CFFAFE</color>
+    <color name="md_theme_dark_error">#F87171</color>
+    <color name="md_theme_dark_errorContainer">#DC2626</color>
+    <color name="md_theme_dark_onError">#7F1D1D</color>
+    <color name="md_theme_dark_onErrorContainer">#FEE2E2</color>
+    <color name="md_theme_dark_background">#0F0F0F</color> <!-- Deep Black -->
+    <color name="md_theme_dark_onBackground">#F4F4F5</color>
+    <color name="md_theme_dark_surface">#18181B</color> <!-- Dark Surface -->
+    <color name="md_theme_dark_onSurface">#F4F4F5</color>
+    <color name="md_theme_dark_surfaceVariant">#27272A</color>
+    <color name="md_theme_dark_onSurfaceVariant">#D4D4D8</color>
+    <color name="md_theme_dark_outline">#71717A</color>
+    <color name="md_theme_dark_inverseOnSurface">#18181B</color>
+    <color name="md_theme_dark_inverseSurface">#F4F4F5</color>
+    <color name="md_theme_dark_inversePrimary">#7C3AED</color>
+
+    <!-- Gen Z Gradient Colors -->
+    <color name="gradient_purple_start">#7C3AED</color>
+    <color name="gradient_purple_end">#EC4899</color>
+    <color name="gradient_blue_start">#3B82F6</color>
+    <color name="gradient_blue_end">#06B6D4</color>
+    <color name="gradient_green_start">#10B981</color>
+    <color name="gradient_green_end">#34D399</color>
+    <color name="gradient_orange_start">#F59E0B</color>
+    <color name="gradient_orange_end">#EF4444</color>
+
+    <!-- Neon Accent Colors -->
+    <color name="neon_purple">#A78BFA</color>
+    <color name="neon_pink">#F472B6</color>
+    <color name="neon_cyan">#22D3EE</color>
+    <color name="neon_green">#34D399</color>
+    <color name="neon_yellow">#FBBF24</color>
+
+    <!-- Status Colors - Modern & Bold -->
+    <color name="status_safe">#10B981</color> <!-- Emerald -->
+    <color name="status_warning">#F59E0B</color> <!-- Amber -->
+    <color name="status_danger">#EF4444</color> <!-- Red -->
+
+    <!-- Glassmorphism Colors -->
+    <color name="glass_white">#33FFFFFF</color> <!-- 20% white -->
+    <color name="glass_dark">#33000000</color> <!-- 20% black -->
+    <color name="glass_purple">#337C3AED</color>
+    <color name="glass_pink">#33EC4899</color>
+
+    <!-- Additional Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Card Background with slight transparency -->
+    <color name="card_bg_light">#F9FAFB</color>
+    <color name="card_bg_dark">#1F1F23</color>
+
+    <!-- Chat Message Colors -->
+    <color name="user_message_background">#7C3AED</color> <!-- Primary purple -->
+    <color name="user_message_timestamp">#E9D5FF</color>
+    <color name="assistant_message_background">#F3F4F6</color>
+    <color name="system_message_background">#FEF3C7</color>
+    <color name="thinking_message_background">#E0E7FF</color>
+
+    <!-- Verification Badge Colors -->
+    <color name="verification_true">#10B981</color> <!-- Green -->
+    <color name="verification_false">#EF4444</color> <!-- Red -->
+    <color name="verification_partial">#F59E0B</color> <!-- Amber -->
+    <color name="verification_misleading">#F97316</color> <!-- Orange -->
+    <color name="verification_unverified">#6B7280</color> <!-- Gray -->
+    <color name="verification_context">#3B82F6</color> <!-- Blue -->
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+
+    <!-- Background -->
+    <color name="background">#F9FAFB</color>
+    <color name="primary">#7C3AED</color>
+
+    <!-- Semantic Colors (for call screening and alerts) -->
+    <color name="error">#EF4444</color> <!-- Red for critical alerts -->
+    <color name="error_light">#FEE2E2</color> <!-- Light red background -->
+    <color name="warning">#F59E0B</color> <!-- Amber for warnings -->
+    <color name="success">#10B981</color> <!-- Green for success -->
+    <color name="info">#3B82F6</color> <!-- Blue for info -->
+</resources>

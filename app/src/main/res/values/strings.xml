@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FraudShieldAI</string>
+
+    <!-- Splash Screen -->
+    <string name="welcome">Welcome to FraudShieldAI</string>
+    <string name="tagline">Your Shield Against Fraud</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Detect Malicious Apps</string>
+    <string name="onboarding_desc_1">Scan and identify malicious applications on your device automatically</string>
+
+    <string name="onboarding_title_2">Monitor Transactions</string>
+    <string name="onboarding_desc_2">Real-time monitoring of UPI transactions to detect fraud patterns</string>
+
+    <string name="onboarding_title_3">Protect Contacts</string>
+    <string name="onboarding_desc_3">Verify contacts against fraud databases and block suspicious numbers</string>
+
+    <string name="onboarding_title_4">AI-Powered Security</string>
+    <string name="onboarding_desc_4">Advanced AI algorithms to protect you from emerging fraud threats</string>
+
+    <string name="get_started">Let\'s Get Started</string>
+    <string name="next">Next</string>
+    <string name="skip">Skip</string>
+
+    <!-- Permissions -->
+    <string name="permissions_title">Grant Permissions</string>
+    <string name="permissions_subtitle">We need these permissions to protect you</string>
+    <string name="permission_phone">Phone</string>
+    <string name="permission_phone_desc">Required to verify your mobile number</string>
+    <string name="permission_contacts">Contacts</string>
+    <string name="permission_contacts_desc">Scan contacts for fraudulent numbers</string>
+    <string name="permission_camera">Camera</string>
+    <string name="permission_camera_desc">Verify documents and detect AI-generated content</string>
+    <string name="permission_location">Location</string>
+    <string name="permission_location_desc">Analyze fraud patterns in your area</string>
+    <string name="permission_notifications">Notifications</string>
+    <string name="permission_notifications_desc">Alert you about potential fraud</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="continue_text">Continue</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="protection_status">Protection Status</string>
+    <string name="active">Active</string>
+    <string name="inactive">Inactive</string>
+    <string name="scan_now">Scan Now</string>
+    <string name="last_scan">Last scan: %1$s</string>
+    <string name="threats_detected">Threats Detected</string>
+    <string name="features">Features</string>
+
+    <!-- Feature Cards -->
+    <string name="malicious_apps">Malicious Apps</string>
+    <string name="malicious_apps_desc">Scan for harmful applications</string>
+    <string name="transaction_monitor">Transaction Monitor</string>
+    <string name="transaction_monitor_desc">Real-time fraud detection</string>
+    <string name="contacts_protection">Contacts Protection</string>
+    <string name="contacts_protection_desc">Verify contact safety</string>
+    <string name="ai_call_detection">AI Call Detection</string>
+    <string name="ai_call_detection_desc">Detect fraudulent calls</string>
+    <string name="fraud_trends">Fraud Trends</string>
+    <string name="fraud_trends_desc">Latest fraud patterns</string>
+    <string name="fact_check">Fact Check</string>
+    <string name="fact_check_desc">Verify information</string>
+
+    <!-- Malicious Apps -->
+    <string name="malicious_apps_title">Malicious Apps Detection</string>
+    <string name="scanning">Scanning…</string>
+    <string name="scan_complete">Scan Complete</string>
+    <string name="apps_scanned">%1$d apps scanned</string>
+    <string name="threats_found">%1$d threats found</string>
+    <string name="no_threats">No threats detected</string>
+    <string name="app_details">App Details</string>
+    <string name="uninstall">Uninstall</string>
+    <string name="risk_level">Risk Level</string>
+    <string name="high_risk">High Risk</string>
+    <string name="medium_risk">Medium Risk</string>
+    <string name="low_risk">Low Risk</string>
+
+    <!-- Transaction Monitor -->
+    <string name="transaction_monitor_title">Transaction Monitor</string>
+    <string name="transaction_monitor_service_label">FraudShieldAI - Transaction Monitor</string>
+    <string name="transaction_monitor_service_desc">Monitors financial apps in real-time to detect and alert you of ongoing transactions. Protects you from unauthorized UPI payments and fraudulent transactions.</string>
+    <string name="monitoring_status">Monitoring Status</string>
+    <string name="service_enabled">Service Enabled</string>
+    <string name="service_disabled">Service Disabled</string>
+    <string name="enable_service">Enable Service</string>
+    <string name="open_accessibility_settings">Open Accessibility Settings</string>
+    <string name="service_instructions">To enable transaction monitoring:\n\n1. Tap the button below\n2. Find "FraudShieldAI" in the list\n3. Toggle the service ON\n4. Grant permission when prompted</string>
+    <string name="monitored_apps">Monitored Apps</string>
+    <string name="monitored_apps_desc">PhonePe, Paytm, Google Pay, and 20+ payment apps</string>
+    <string name="alert_settings">Alert Settings</string>
+    <string name="alert_on_transaction">Alert on transaction detected</string>
+    <string name="alert_on_amount_entry">Alert on amount entry</string>
+    <string name="transaction_history">Transaction Alerts History</string>
+    <string name="no_transactions">No transactions detected yet</string>
+
+    <!-- Common -->
+    <string name="loading">Loading…</string>
+    <string name="error">Error</string>
+    <string name="retry">Retry</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="app_icon">App Icon</string>
+</resources>

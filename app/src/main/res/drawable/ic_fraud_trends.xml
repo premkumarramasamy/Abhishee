@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Chart/Graph with warning trend -->
+    <path
+        android:fillColor="?attr/colorPrimary"
+        android:pathData="M3,13h2v7H3V13z M7,9h2v11H7V9z M11,5h2v15h-2V5z M15,8h2v12h-2V8z M19,11h2v9h-2V11z"/>
+    <!-- Warning arrow up -->
+    <path
+        android:fillColor="?attr/colorError"
+        android:pathData="M16,3l-4,4h3v4h2V7h3L16,3z"/>
+</vector>

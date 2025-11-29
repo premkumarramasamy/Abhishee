@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Monitor/Transaction tracking for onboarding -->
+    <path
+        android:fillColor="?attr/colorPrimaryContainer"
+        android:pathData="M40,8H8C5.79,8,4,9.79,4,12v20c0,2.21,1.79,4,4,4h12v4h8v-4h12c2.21,0,4-1.79,4-4V12C44,9.79,42.21,8,40,8z"/>
+    <path
+        android:fillColor="?attr/colorPrimary"
+        android:pathData="M12,18l4,8l4-12l4,8l4-4h8v-2H30l-2,2l-4-8l-4,12l-4-8l-4,6H8v2H12z"/>
+</vector>

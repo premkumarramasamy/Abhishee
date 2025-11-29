@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardElevation="3dp"
+    app:cardCornerRadius="16dp"
+    app:strokeWidth="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Contact Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Risk Level Indicator -->
+            <View
+                android:id="@+id/viewRiskIndicator"
+                android:layout_width="8dp"
+                android:layout_height="48dp"
+                android:background="#EF4444"
+                android:layout_marginEnd="12dp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <!-- Contact Name -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/textContactName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Unknown Sender"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="?attr/colorOnSurface"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    tools:text="Unknown Sender" />
+
+                <!-- Phone Number -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/textPhoneNumber"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="+91 1234567890"
+                    android:textSize="14sp"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:layout_marginTop="2dp"
+                    tools:text="+91 1234567890" />
+
+            </LinearLayout>
+
+            <!-- Risk Level Badge -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                android:layout_marginStart="8dp">
+
+                <LinearLayout
+                    android:id="@+id/layoutRiskBadge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="#FFEBEE"
+                    android:padding="8dp"
+                    android:gravity="center">
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/textRiskScore"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="85"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#EF4444"
+                        tools:text="85" />
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/textRiskLevel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="HIGH"
+                        android:textSize="9sp"
+                        android:textStyle="bold"
+                        android:textColor="#EF4444"
+                        tools:text="HIGH" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+
+        <!-- Source Chips -->
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipGroupSources"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:singleLine="true">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipPhoneContact"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📞 Contact"
+                android:textSize="11sp"
+                android:visibility="gone"
+                style="@style/Widget.Material3.Chip.Assist" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipSms"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💬 SMS"
+                android:textSize="11sp"
+                android:visibility="gone"
+                style="@style/Widget.Material3.Chip.Assist" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipUpi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💰 UPI"
+                android:textSize="11sp"
+                android:visibility="gone"
+                style="@style/Widget.Material3.Chip.Assist" />
+
+        </com.google.android.material.chip.ChipGroup>
+
+        <!-- Fraud Indicators -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/textFraudIndicators"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚠️ Lottery scam keywords detected\n⚠️ Suspicious number pattern\n⚠️ Urgency tactics"
+            android:textSize="13sp"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:layout_marginTop="12dp"
+            android:lineSpacingExtra="4dp"
+            android:maxLines="3"
+            android:ellipsize="end"
+            tools:text="⚠️ Lottery scam keywords detected\n⚠️ Suspicious number pattern" />
+
+        <!-- Recommendation -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="#FFF3E0">
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/textRecommendation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="⚠️ HIGH RISK: This contact exhibits several suspicious patterns. Avoid sharing personal or financial information."
+                android:textSize="12sp"
+                android:textColor="#E65100"
+                android:padding="10dp"
+                tools:text="⚠️ HIGH RISK: Avoid sharing personal information." />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp"
+            android:gravity="end">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonViewDetails"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Details"
+                android:textSize="12sp"
+                style="@style/Widget.Material3.Button.TextButton" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonBlock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Block"
+                android:textSize="12sp"
+                android:visibility="gone"
+                style="@style/Widget.Material3.Button.TonalButton"
+                app:icon="@drawable/ic_security"
+                android:layout_marginStart="8dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
